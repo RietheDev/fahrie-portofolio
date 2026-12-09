@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fahrie (RietheDev) — Web Developer &amp; Creative Technologist</title>
+  <meta name="description" content="Portofolio resmi Fahrie (RietheDev), Web Developer dan Creative Technologist yang berfokus pada performa, arsitektur web yang rapi, dan antarmuka digital yang jernih.">
+  <meta name="author" content="Fahrie (RietheDev)">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Beranda Fahrie">
+        Fahrie<span class="brand-dot" aria-hidden="true">.</span>
+      </a>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="Navigasi utama">
+        <a href="#hero" class="nav-link active">Beranda</a>
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#skills" class="nav-link">Keahlian</a>
+        <a href="#experience" class="nav-link">Pengalaman</a>
+        <a href="#contact" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Ganti tema" aria-pressed="false">
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2.2"></path>
+            <path d="M12 19.8V22"></path>
+            <path d="m4.93 4.93 1.56 1.56"></path>
+            <path d="m17.51 17.51 1.56 1.56"></path>
+            <path d="M2 12h2.2"></path>
+            <path d="M19.8 12H22"></path>
+            <path d="m6.49 17.51-1.56 1.56"></path>
+            <path d="m19.07 4.93-1.56 1.56"></path>
+          </svg>
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.4 14.5A8.5 8.5 0 0 1 9.5 3.6a8.5 8.5 0 1 0 10.9 10.9Z"></path>
+          </svg>
+        </button>
+
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu navigasi">
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="hero" class="section hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="hero-eyebrow" data-reveal>
+            <span class="eyebrow-marker" aria-hidden="true"></span>
+            <span>Tersedia untuk kolaborasi &amp; proyek</span>
+          </p>
+
+          <h1 class="hero-title" data-reveal>
+            Halo, saya Fahrie. Saya membangun produk web yang <span class="text-accent">cepat, jernih,</span> dan tahan lama.
+          </h1>
+
+          <p class="hero-role" data-reveal>
+            <span class="hero-role-prefix" aria-hidden="true">//</span>
+            <span id="typing-role" class="typing-role">Full-Stack Web Developer</span>
+          </p>
+
+          <p class="hero-intro" data-reveal>
+            Dikenal di GitHub sebagai <strong>RietheDev</strong>. Saya memadukan rekayasa frontend yang presisi, arsitektur kode yang bersih, dan perhatian pada detail interaksi untuk menghadirkan pengalaman web yang nyaman digunakan.
+          </p>
+
+          <div class="hero-actions" data-reveal>
+            <a href="#projects" class="btn btn-primary">
+              <span>Lihat Karya Pilihan</span>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 10h11"></path>
+                <path d="m10.5 5 5 5-5 5"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Mulai Diskusi</a>
+          </div>
+
+          <div class="hero-meta" data-reveal>
+            <a href="https://github.com/RietheDev" class="meta-link" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.86v2.76c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/>
+              </svg>
+              <span>github.com/RietheDev</span>
+            </a>
+            <span class="meta-divider" aria-hidden="true">/</span>
+            <span class="meta-location">Indonesia &middot; WIB (UTC+7)</span>
+          </div>
+        </div>
+
+        <aside class="hero-visual" aria-label="Ringkasan profil rekayasa Fahrie" data-reveal>
+          <div class="specimen-card">
+            <div class="specimen-top">
+              <span class="specimen-tag">RIETHEDEV // STUDIO SPEC</span>
+              <span class="specimen-status">v2026</span>
+            </div>
+
+            <div class="specimen-art" aria-hidden="true">
+              <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="studioGlow" cx="62%" cy="42%" r="55%">
+                    <stop offset="0%" stop-color="currentColor" stop-opacity="0.22"/>
+                    <stop offset="100%" stop-color="currentColor" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="360" height="220" fill="url(#studioGlow)" class="art-accent-fill"/>
+                <circle cx="212" cy="108" r="76" stroke="currentColor" stroke-opacity="0.16" stroke-width="1"/>
+                <circle cx="212" cy="108" r="48" stroke="currentColor" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 5"/>
+                <path d="M44 166C92 166 112 58 176 58C236 58 248 152 316 110" stroke="currentColor" stroke-width="1.6" class="art-accent-stroke"/>
+                <path d="M44 148H316" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+                <path d="M176 28V192" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+                <rect x="64" y="48" width="84" height="52" rx="6" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"/>
+                <line x1="78" y1="67" x2="122" y2="67" stroke="currentColor" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+                <line x1="78" y1="81" x2="132" y2="81" stroke="currentColor" stroke-opacity="0.2" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="176" cy="58" r="5.5" class="art-accent-node"/>
+                <circle cx="212" cy="108" r="4" fill="currentColor" fill-opacity="0.65"/>
+                <circle cx="316" cy="110" r="3.5" class="art-accent-node"/>
+              </svg>
+            </div>
+
+            <div class="specimen-code">
+              <pre><code><span class="code-key">const</span> fahrie = {
+  peran: <span class="code-str">'Web Developer'</span>,
+  fokus: [<span class="code-str">'Frontend Craft'</span>, <span class="code-str">'Arsitektur Web'</span>],
+  prinsip: <span class="code-str">'Ringkas, cepat, aksesibel'</span>
+};</code></pre>
+            </div>
+
+            <dl class="specimen-specs">
+              <div class="spec-row">
+                <dt>Pendekatan</dt>
+                <dd>Semantic HTML, CSS modern, Vanilla JS &amp; ekosistem web</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Standar</dt>
+                <dd>Performa tinggi, responsif, dan ramah aksesibilitas</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-index">01 / Tentang</span>
+          <h2 class="section-title">Menjembatani kejelasan desain dengan rekayasa web yang solid.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative" data-reveal>
+            <p class="lead-text">
+              Saya Fahrie, seorang pengembang web yang percaya bahwa perangkat lunak terbaik terasa ringan, terstruktur, dan langsung membantu penggunanya menyelesaikan tujuan tanpa hambatan visual.
+            </p>
+            <p>
+              Mulai dari halaman produk berkinerja tinggi, sistem komponen antarmuka, hingga utilitas pengembangan mandiri, saya terbiasa menangani alur kerja dari perancangan tata letak hingga implementasi kode produksi yang mudah dipelihara.
+            </p>
+            <p>
+              Di luar pekerjaan proyek, saya aktif bereksperimen dengan pola arsitektur frontend, aksesibilitas web, dan perangkat open-source di GitHub <a href="https://github.com/RietheDev" class="inline-link" target="_blank" rel="noopener noreferrer">@RietheDev</a>.
+            </p>
+          </div>
+
+          <div class="about-principles" data-reveal>
+            <h3 class="principles-heading">Prinsip Kerja</h3>
+            <ul class="principles-list">
+              <li>
+                <span class="principle-num">01</span>
+                <div>
+                  <strong>Fokus pada keterbacaan &amp; kecepatan</strong>
+                  <p>Setiap aset, skrip, dan transisi dipertimbangkan agar halaman tetap ringan di berbagai perangkat.</p>
+                </div>
+              </li>
+              <li>
+                <span class="principle-num">02</span>
+                <div>
+                  <strong>Kode bersih &amp; modular</strong>
+                  <p>Struktur file dan penamaan yang konsisten memudahkan pengembangan lanjutan maupun kolaborasi tim.</p>
+                </div>
+              </li>
+              <li>
+                <span class="principle-num">03</span>
+                <div>
+                  <strong>Detail antarmuka yang fungsional</strong>
+                  <p>Tipografi terukur, kontras nyaman di mode gelap maupun terang, serta dukungan navigasi keyboard.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="stats-strip" data-reveal>
+          <div class="stat-item">
+            <span class="stat-number" data-count="12" data-suffix="+">12+</span>
+            <span class="stat-label">Proyek Selesai</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="3" data-suffix="+">3+</span>
+            <span class="stat-label">Tahun Eksplorasi</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="15" data-suffix="+">15+</span>
+            <span class="stat-label">Teknologi Dikuasai</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="100" data-suffix="%">100%</span>
+            <span class="stat-label">Komitmen Kode Bersih</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section-header section-header-row" data-reveal>
+          <div>
+            <span class="section-index">02 / Proyek</span>
+            <h2 class="section-title">Karya pilihan yang dirancang dan dibangun langsung.</h2>
+          </div>
+          <p class="section-desc">
+            Kumpulan aplikasi web, eksplorasi antarmuka, dan perangkat bantu developer. Klik detail untuk melihat arsitektur serta sorotan tiap proyek.
+          </p>
+        </div>
+
+        <div id="project-filters" class="project-filters" role="tablist" aria-label="Filter proyek" data-reveal>
+          <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">Semua</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web App</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ui">UI &amp; Desain</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="tools">Dev Tools</button>
+        </div>
+
+        <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <div class="section-header section-header-row" data-reveal>
+          <div>
+            <span class="section-index">03 / Keahlian</span>
+            <h2 class="section-title">Perangkat dan teknologi yang saya gunakan sehari-hari.</h2>
+          </div>
+          <p class="section-desc">
+            Kombinasi fondasi web standar, desain antarmuka, serta alur kerja pengembangan modern untuk menjaga kualitas dari ide hingga rilis.
+          </p>
+        </div>
+
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience">
+      <div class="container">
+        <div class="section-header section-header-row" data-reveal>
+          <div>
+            <span class="section-index">04 / Pengalaman</span>
+            <h2 class="section-title">Perjalanan belajar, kolaborasi, dan kontribusi.</h2>
+          </div>
+          <p class="section-desc">
+            Rekam jejak pengembangan produk digital, pengerjaan proyek mandiri, dan kontribusi pada ekosistem perangkat web.
+          </p>
+        </div>
+
+        <div id="experience-timeline" class="timeline"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-index">05 / Kontak</span>
+          <h2 class="section-title">Punya ide menarik atau butuh partner membangun web?</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info" data-reveal>
+            <p class="contact-lead">
+              Saya terbuka untuk proyek freelance, kolaborasi produk digital, maupun diskusi seputar rekayasa frontend dan desain antarmuka.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-row">
+                <span class="channel-label">Email Langsung</span>
+                <span class="channel-value">fahrie@riethedev.dev</span>
+              </div>
+              <div class="channel-row">
+                <span class="channel-label">GitHub</span>
+                <a href="https://github.com/RietheDev" class="channel-link" target="_blank" rel="noopener noreferrer">
+                  https://github.com/RietheDev
+                </a>
+              </div>
+              <div class="channel-row">
+                <span class="channel-label">Zona Waktu</span>
+                <span class="channel-value">Indonesia &middot; WIB (UTC+7)</span>
+              </div>
+            </div>
+
+            <div class="contact-cta-group">
+              <a href="https://github.com/RietheDev" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                <span>Kunjungi GitHub</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 14 14 6"></path>
+                  <path d="M7.5 6H14v6.5"></path>
+                </svg>
+              </a>
+              <button id="copy-email-btn" class="btn btn-secondary" type="button" data-email="fahrie@riethedev.dev">
+                Salin Email
+              </button>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate data-reveal>
+            <div class="form-field">
+              <label for="contact-name">Nama</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required placeholder="Nama lengkap Anda">
+              <span class="field-error" data-error-for="name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="nama@domain.com">
+              <span class="field-error" data-error-for="email" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Pesan</label>
+              <textarea id="contact-message" name="message" rows="5" required placeholder="Ceritakan singkat mengenai proyek, kebutuhan, atau ide kolaborasi Anda..."></textarea>
+              <span class="field-error" data-error-for="message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span>Kirim Pesan</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 10h11"></path>
+                  <path d="m10.5 5 5 5-5 5"></path>
+                </svg>
+              </button>
+              <p class="form-note">Pesan akan menyiapkan draf email siap kirim secara langsung.</p>
+            </div>
+
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand">Fahrie<span class="brand-dot" aria-hidden="true">.</span></a>
+        <p class="footer-tagline">Dibangun dengan HTML semantik, CSS murni, dan Vanilla JavaScript.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">Tentang</a>
+        <a href="#projects">Proyek</a>
+        <a href="#skills">Keahlian</a>
+        <a href="https://github.com/RietheDev" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Fahrie (RietheDev). Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-panel">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Tutup modal">&times;</button>
+      <div id="modal-visual" class="modal-visual"></div>
+      <div class="modal-body">
+        <span id="modal-category" class="project-badge"></span>
+        <h3 id="modal-title" class="modal-title"></h3>
+        <p id="modal-desc" class="modal-desc"></p>
+        <ul id="modal-highlights" class="modal-highlights"></ul>
+        <div id="modal-tags" class="project-tags"></div>
+        <div id="modal-links" class="modal-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M10 15.5V4.5"></path>
+      <path d="m5 9.5 5-5 5 5"></path>
+    </svg>
+  </button>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/data.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
